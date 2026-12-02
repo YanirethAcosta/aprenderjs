@@ -1,0 +1,155 @@
+/* Reset de márgenes y paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo y configuración de la fuente */
+body {
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a); /* Fondo oscuro con gradiente */
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Estilos para el título */
+h1 {
+    font-size: 2.5em;
+    color: #00FFDD; /* Color cibernético */
+    text-shadow: 0 0 15px rgba(0, 255, 221, 0.5);
+    margin-bottom: 20px;
+}
+
+/* Estilos para los botones */
+.boton {
+    background-color: #00FFDD; /* Color brillante */
+    color: #111;
+    border: none;
+    padding: 12px 30px;
+    margin: 10px;
+    border-radius: 30px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.boton:hover {
+    transform: scale(1.1); /* Efecto hover de agrandamiento */
+    box-shadow: 0 0 15px rgba(0, 255, 221, 0.7); /* Efecto de resplandor */
+}
+
+/* Caja que contiene el contenido cambiado */
+.caja {
+    width: 80%;
+    min-height: 100px;
+    background-color: rgba(0, 255, 221, 0.1);
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(0, 255, 221, 0.3);
+}
+
+/* Estilos para las imágenes dentro de la caja */
+.caja img {
+    width: 60%;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid #00FFDD;
+    box-shadow: 0 0 10px rgba(0, 255, 221, 0.4);
+}
+
+/* Animación de la caja */
+.animacion {
+    animation: cambioColor 2s ease-in-out infinite;  /* Animación infinita */
+}
+
+/* Definimos la animación */
+@keyframes cambioColor {
+    0% {
+        background-color: rgba(0, 255, 221, 0.1);  /* Inicial */
+        transform: scale(1);
+    }
+    50% {
+        background-color: rgba(255, 0, 0, 0.1);   /* Cambio de color */
+        transform: scale(1.2);                      /* Aumentar el tamaño */
+    }
+    100% {
+        background-color: rgba(0, 255, 221, 0.1);  /* Regresa al color inicial */
+        transform: scale(1);                        /* Regresa al tamaño original */
+    }
+}
+
+/* Estilos del modal */
+.modal {
+    display: none; /* El modal está oculto por defecto */
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4); /* Fondo semitransparente */
+}
+
+.modal-contenido {
+    background-color: #777474c2; /* Fondo blanco */
+    color: #00FFDD;
+    margin: 15% auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 500px;
+    position: relative; /* Necesario para posicionar la "X" dentro de este contenedor */
+}
+
+/* Estilos para la "X" dentro del modal */
+.cerrar {
+    position: absolute;
+    top: 10px; /* Ubicación desde la parte superior */
+    right: 10px; /* Ubicación desde la parte derecha */
+    color: #00FFDD; /* Color negro para la "X" */
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Efectos cuando pasas el cursor por encima de la "X" */
+.cerrar:hover,
+.cerrar:focus {
+    color: #333; /* Gris oscuro cuando pasa el cursor */
+    text-decoration: none;
+}
+
+/* Fondo parallax */
+.parallax {
+    background-image: url('../imagen/js.jpg');
+    height: 100vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Estilos del modo claro */
+.modo-claro {
+    background: linear-gradient(135deg, #ffffff, #f0f0f0);  /* Fondo claro */
+    color: #111;  /* Color de texto oscuro */
+}
+
+.modo-claro .boton {
+    background-color: #111;  /* Botones más oscuros en modo claro */
+    color: #fff;  /* Color blanco en los botones */
+}
+
+.modo-claro .caja {
+    background-color: rgba(0, 0, 0, 0.1);  /* Fondo oscuro en la caja */
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onload</title>
+    <link rel="stylesheet" href="css/estilo.css"> <!-- Enlace al archivo CSS -->
+</head>
+<body>
+    <h1>Interacción Futurista</h1>
+    
+    <!-- Contenedor de los botones -->
+    <div class="boton-container">
+        <button id="boton1" class="boton">Texto</button>
+        <button id="boton2" class="boton">Logo JS</button>
+        <button id="boton3" class="boton">Cambiar Tema</button>
+        <button id="boton4" class="boton">Efecto Animado</button>
+        <button id="boton5" class="boton">Formulario</button>
+        <button id="boton6" class="boton">Modal</button>
+    </div>
+
+    <!-- Caja para mostrar el contenido -->
+    <div class="caja"></div>
+    <div id="formulario" style="display:none;">
+        <input type="text" id="nombre" placeholder="Tu nombre" />
+        <button id="enviar" class="boton">Enviar</button>
+    </div>
+    
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar">&times;</span>
+            <h2>Información Adicional</h2>
+            <p>Este es un mensaje dentro de un modal emergente.</p>
+            <p>Este es un mensaje dentro de un modal emergente.</p>
+            <p>Este es un mensaje dentro de un modal emergente.</p>
+            <p>Este es un mensaje dentro de un modal emergente.</p>
+            <p>Este es un mensaje dentro de un modal emergente.</p>
+        </div>
+    </div>
+
+    <div class="parallax"></div>
+    <script src="js/onload.js"></script> <!-- Enlace al archivo JavaScript -->
+</body>
+</html>
